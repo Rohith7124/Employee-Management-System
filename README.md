@@ -188,7 +188,3 @@ http://localhost:2025
 - Spring Security for login and roles
 - Use environment variables for database credentials
  
----
-**Your Name**
-GitHub: [@your-username](https://github.com/your-username)
- 
