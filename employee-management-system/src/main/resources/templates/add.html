@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Add Employee</title>
+
+<style>
+body {
+    font-family: 'Segoe UI';
+    background: #f4f6fb;
+    padding: 40px;
+}
+
+h1 {
+    text-align: center;
+}
+
+.center-box {
+    display: flex;
+    justify-content: center;
+}
+
+.card {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 12px 30px rgba(0,0,0,0.12);
+}
+
+table {
+    border-collapse: collapse;
+}
+
+td {
+    padding: 10px;
+}
+
+input {
+    width: 220px;
+    padding: 8px;
+    border-radius: 6px;
+    border: 1px solid #ccc;
+}
+
+button {
+    padding: 8px 18px;
+    border-radius: 20px;
+    border: none;
+    background: #4f46e5;
+    color: white;
+}
+
+.back {
+    margin-top: 20px;
+    background: #9ca3af;
+}
+</style>
+
+</head>
+<body>
+
+<h1>Add Employee</h1>
+
+<div class="center-box">
+<div class="card">
+<form action="/add" method="post">
+<table>
+<tr><td>Name</td><td><input name="name"></td></tr>
+<tr><td>Email</td><td><input name="email"></td></tr>
+<tr><td>DOJ</td><td><input type="date" name="doj"></td></tr>
+<tr><td>Mobile</td><td><input name="mobile"></td></tr>
+</table>
+<br>
+<button>Add</button>
+</form>
+</div>
+</div>
+
+<div class="center-box">
+<a href="/"><button class="back">Back</button></a>
+</div>
+
+</body>
+</html>
